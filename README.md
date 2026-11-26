@@ -2,7 +2,7 @@
 
 Lab de AWS que construye un Amazon Bedrock Agent capaz de consultar una API interna privada sin que ningún tramo del flujo pase por internet. Un cliente dentro de una subnet sin salida a internet invoca al agente por el VPC endpoint `bedrock-agent-runtime`. El agente usa un Action Group cuya Lambda consulta una API Gateway en modo PRIVATE por el endpoint `execute-api`.
 
-📝 Artículo paso a paso en dev.to: [Construí un Bedrock Agent que jamás toca internet]([<LINK_ARTICULO>](https://dev.to/franciscojeg78/construi-un-bedrock-agent-que-jamas-toca-internet-170k))
+📝 Artículo paso a paso en dev.to: [Construí un Bedrock Agent que jamás toca internet]([<https://dev.to/franciscojeg78/construi-un-bedrock-agent-que-jamas-toca-internet-170k>]
 
 ![Arquitectura del lab](diagram/arquitectura-bedrock-privatelink.png)
 
