@@ -1,0 +1,15 @@
+{
+  "functions": [
+    {
+      "name": "consultar_tickets",
+      "description": "Obtiene la lista de tickets de soporte para un cliente dado su ID",
+      "parameters": {
+        "client_id": {
+          "type": "string",
+          "description": "El identificador del cliente, ej: ACME-001",
+          "required": true
+        }
+      }
+    }
+  ]
+}

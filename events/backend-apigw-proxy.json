@@ -1,0 +1,5 @@
+{
+  "httpMethod": "GET",
+  "path": "/tickets",
+  "queryStringParameters": { "client_id": "ACME-001" }
+}

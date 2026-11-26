@@ -1,0 +1,13 @@
+{
+  "messageVersion": "1.0",
+  "agent": { "name": "lab-agente-soporte-interno", "id": "<AGENT_ID>", "alias": "TSTALIASID", "version": "DRAFT" },
+  "inputText": "¿Cuáles son los tickets abiertos del cliente ACME-001?",
+  "sessionId": "test-session-001",
+  "actionGroup": "tickets-action-group",
+  "function": "consultar_tickets",
+  "parameters": [
+    { "name": "client_id", "type": "string", "value": "ACME-001" }
+  ],
+  "sessionAttributes": {},
+  "promptSessionAttributes": {}
+}
